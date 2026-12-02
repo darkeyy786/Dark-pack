@@ -56,7 +56,7 @@ from aiogram.types import (
 # CONFIG
 # ============================================================
 
-BOT_TOKEN = "9112855234:AAHKzOg5P6sZGuUrQ57uGV3xhc9b0aBI1ok"
+BOT_TOKEN = "8960774742:AAFECYVm5YkKhonl9MRkzZv9jJ8M-_qUYqo"
 ADMIN_ID = 8273971897
 DB_FILE = "darkpack.db"
 
